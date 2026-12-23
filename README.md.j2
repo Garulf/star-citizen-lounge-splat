@@ -1,0 +1,42 @@
+{% extends "base.md.j2" %}
+
+{% block screenshots %}
+A Star Citizen ship lounge captured as a 3D Gaussian splat. Walk around it in your browser.
+
+[![The lounge in the viewer](preview.png)](https://garulf.github.io/star-citizen-lounge-splat/)
+
+**[Open the viewer](https://garulf.github.io/star-citizen-lounge-splat/)** (about 32 MB, best on a desktop with a real GPU)
+{% endblock %}
+
+{% block install %}{% endblock %}
+
+{% block usage %}
+## Controls
+
+| Input | Action |
+| --- | --- |
+| Drag | Look around |
+| W A S D | Move (Shift for faster, Ctrl for slower) |
+| Click | Fly to a spot |
+| R | Reset the camera |
+
+If the page stays blank, try the [WebGL version](https://garulf.github.io/star-citizen-lounge-splat/?webgl).
+
+`index.html` has everything in it, so it also works offline from a downloaded copy.
+{% endblock %}
+
+{% block extra %}
+## How it was made
+
+Two minutes of 1440p gameplay footage, cut down to 365 frames. Camera positions come from [COLMAP](https://github.com/colmap/colmap), the splat was trained with [Brush](https://github.com/ArthurBrussee/brush), and [splat-transform](https://github.com/playcanvas/splat-transform) packed the result into one page. It has 1.35 million splats.
+{% endblock %}
+
+{% block contributing %}{% endblock %}
+
+{% block license %}
+## Credits
+
+The viewer is [SuperSplat Viewer](https://github.com/playcanvas/supersplat-viewer) by PlayCanvas, under the [MIT license](licenses/supersplat-viewer.txt).
+
+This is an unofficial fan project, not affiliated with Cloud Imperium Games. Star Citizen and its artwork belong to their respective owners.
+{% endblock %}
